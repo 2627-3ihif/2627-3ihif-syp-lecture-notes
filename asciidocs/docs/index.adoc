@@ -10,7 +10,7 @@ ifndef::imagesdir[:imagesdir: images]
 :toc:
 ifdef::backend-html5[]
 // https://fontawesome.com/v4.7.0/icons/
-icon:file-text-o[link=https://github.com/2627-3ihif/2627-3bhif-syp-lecture-notes/main/asciidocs/{docname}.adoc] ‏ ‏ ‎
+icon:file-text-o[link=https://github.com/2627-3ihif/2627-3ihif-syp-lecture-notes/main/asciidocs/{docname}.adoc] ‏ ‏ ‎
 icon:github-square[link=https://github.com/2627-3ihif/2627-3ihif-syp-lecture-notes] ‏ ‏ ‎
 icon:home[link=http://edufs.edu.htl-leonding.ac.at/~t.stuetz/hugo/2021/01/lecture-notes/]
 endif::backend-html5[]
