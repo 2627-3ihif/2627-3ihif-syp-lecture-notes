@@ -15,8 +15,24 @@ icon:github-square[link=https://github.com/2627-3ihif/2627-3ihif-syp-lecture-not
 icon:home[link=http://edufs.edu.htl-leonding.ac.at/~t.stuetz/hugo/2021/01/lecture-notes/]
 endif::backend-html5[]
 
+== General
+
+https://htl-leonding-college.github.io/curriculum-syp3/[Curriculum^]
+
+
 == 2026-09-22
 
 * Introduction
+
+image::magisches-dreieck.png[]
+
+image::zielarten.png[]
+
+image::effektivitaet-vs-effizienz.png[]
+
+=== Git
+
+Technology ... git
+Provider ... github, gitlab, bitbucket, ...
 
 
