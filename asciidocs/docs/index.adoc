@@ -35,4 +35,31 @@ image::effektivitaet-vs-effizienz.png[]
 Technology ... git
 Provider ... github, gitlab, bitbucket, ...
 
+=== Lesson 1
+
+== 2026-09-29
+
+
+=== Lesson 2
+
+
+* in git-lessons change the terms in the diagrams
+* Die Namen der Kreativitätstechniken sowohl in englisch als auch deutsch
+
+=== Lesson 3 branching & merging
+
+* Überarbeiten der git-Skripten
+** Zuerst das Problem darstellen (Szenario)
+** Dann die Lösung allgemein darstellen
+** Schließlich die technischen Details
+
+* Beim branching die Branching strategy nicht vergessen
+
+
+
+
+
+
+
+
 
