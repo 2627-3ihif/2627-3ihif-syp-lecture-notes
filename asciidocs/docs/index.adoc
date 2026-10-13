@@ -30,6 +30,9 @@ image::zielarten.png[]
 
 image::effektivitaet-vs-effizienz.png[]
 
+image::simple-project-solving-algorithm.png[]
+
+
 === Git
 
 Technology ... git
@@ -42,9 +45,11 @@ Provider ... github, gitlab, bitbucket, ...
 
 === Lesson 2
 
-
+[IMPORTANT]
+====
 * in git-lessons change the terms in the diagrams
 * Die Namen der Kreativitätstechniken sowohl in englisch als auch deutsch
+====
 
 === Lesson 3 branching & merging
 
@@ -54,6 +59,50 @@ Provider ... github, gitlab, bitbucket, ...
 ** Schließlich die technischen Details
 
 * Beim branching die Branching strategy nicht vergessen
+
+
+=== Project
+
+* in Java and javaFX
+* we have to speak about design patterns
+* We will *not* use testing from the beginning (junit, assertj)
+* 7 teams
+* topics will be provided by the teacher
+
+
+
+
+== 2026-10-06
+
+
+=== Lesson 4
+
+[.line-through]#* Nutzwertanalyse WIRD NICHT BESPROCHEN
+** Bei Nutzwertanalyse nicht im 3. Jg machen.
+** Ev. die eigenen Folien mit mehr Beispielen verwenden#
+
+
+
+image::https://htl-leonding-college.github.io/git-lecture-notes/images/fork-and-branch.png[]
+
+
+=== Lesson 5: Theory: Eliciting requirements from people and documents
+
+=== Lesson 14: Practice: What containers solve
+
+
+== 2026-10-13
+
+* https://forms.gle/BGgBrsnaVi8sYm5Q6[Application Form IoT]
+
+
+
+
+
+
+
+
+
 
 
 
