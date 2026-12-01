@@ -99,6 +99,123 @@ image::https://htl-leonding-college.github.io/git-lecture-notes/images/fork-and-
 
 
 
+== 2026-10-20
+
+* Anmerkungen Curriculum
+
+** [ ] Dokumentenanalyse fehlt !!!!!
+** [ ] Lesson 16: One image, several environments -> the diagram is not mentioning container -> replace it with my own
+** [ ] Enter the test dates in webuntis
+** [ ] Die Fragen im Curriculum, die eigentlich den Fragenkatalog erstzen sollen sind nicht ok. Beim Fragenkatalog geht es vorrangig nicht um begleitende Fragen, sondern um Wissen, die als Voraussetzung für den Unterricht benötigt wird (zB Shell-Programmierung)
+** [ ] Die Themen für den 4. Jahrgang (Berichtswesen, Doku, Testen) hinzufügen
+
+
+== How to create a docker image
+
+
+== Docker Compose
+
+
+== 2026-11-03
+
+=== Lesson 6: Theory and Practice (asciidoc)
+=== Lesson 7: Theory and Practice
+
+
+== 2026-11-17
+
+=== Project with ai-agent
+
+.gitkeep
+
+https://github.com/education/students
+
+== 2026-11-24
+
+////
+Fragen:
+* What is a git "remote". Where to change?
+* Which ways to combine branches to one branch again are available?
+** Show the difference in a commit-diagram
+* Why are the arrow-heads often in from the end (HEAD) to the beginning and not vice versa?
+////
+
+
+image::syp-projects.png[]
+
+
+
+== 2026-12-01
+
+=== Issue
+
+In software engineering and project management (such as GitHub, GitLab, or Jira), an issue is the *generic umbrella term* for any tracked unit of work, problem, or discussion item in a project.
+Rather than meaning only a "problem," it serves as a standardized container for different types of work:
+• *Bug* / Defect: Something broken or behaving unexpectedly.
+• *Feature* / Enhancement: A request for new functionality or an improvement to existing behavior.
+• *Task* / *Chore*: Routine technical work (e.g., refactoring, dependency updates, CI/CD setup).
+• *User Story*: A requirement phrased from the end user's perspective.
+• *Documentation* / *Question*: Updates to docs, architectural proposals, or open technical questions.
+
+
+=== L11 Tutorial: Scrum on a GitHub Projects board
+
+homework: work through this tutorial
+
+=== L19 Waterfall and the V-model
+
+=== L7 Process models as three tempos of one pattern
+
+=== L20 Scrum in Outline
+
+=== L8 Why specifications instead of a requirements document
+
+homework: read this and work through the tutorial
+
+=== Kubernetes (k8s)
+
+image::kubernetes.png[]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
