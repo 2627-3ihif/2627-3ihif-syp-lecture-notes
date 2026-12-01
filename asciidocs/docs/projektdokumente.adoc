@@ -1,0 +1,147 @@
+= Projektdokumente: Projektantrag, Projektauftrag, Pflichtenheft
+Thomas Stütz
+1.0.0, 2026-12-01
+:icons: font
+:experimental:
+:sectnums:
+:docinfo: shared
+ifndef::imagesdir[:imagesdir: images]
+:toc: left
+:toc-title: Inhalt
+
+ifdef::backend-html5[]
+icon:file-text-o[link=https://github.com/2627-3ihif/2627-3ihif-syp-lecture-notes/blob/main/asciidocs/docs/{docname}.adoc] ‏ ‏ ‎
+icon:github-square[link=https://github.com/2627-3ihif/2627-3ihif-syp-lecture-notes] ‏ ‏ ‎
+icon:home[link=index.html]
+endif::backend-html5[]
+
+[IMPORTANT]
+====
+*Abgabe aller drei Dokumente: Dienstag, 15.12.2026, Unterrichtsbeginn.*
+
+Abgegeben wird ausschließlich im Team-Repository (Pull Request nach `main`).
+====
+
+== Überblick
+
+[cols="1,2,2",options="header"]
+|===
+|Dokument |Frage |Datei im Team-Repo
+
+|Projektantrag
+|*Ob* — Lohnt sich das Projekt, und was ist offen daran?
+|`docs/projektantrag.adoc`
+
+|Projektauftrag
+|*Was genau, bis wann, mit wem* — verbindliche Vereinbarung mit dem Auftraggeber
+|`docs/projektauftrag.adoc`
+
+|Pflichtenheft
+|*Was soll das System leisten* — prüfbare Anforderungen
+|`docs/pflichtenheft.adoc`
+|===
+
+Die Vorlagen liegen bereits in eurem Repository im Ordner `docs/`. Ersetzt
+jedes `TODO` durch euren Inhalt. Die Erklärungstexte unter den Überschriften
+dürfen (und sollen) gelöscht werden, sobald der Abschnitt ausgefüllt ist.
+
+TIP: Projektantrag und Projektauftrag folgen der Feldstruktur des
+Diplomarbeitsantrags. Was ihr hier übt, braucht ihr im 5. Jahrgang wieder.
+
+== Ablauf der Abgabe
+
+In eurem Repository gibt es zu jedem Dokument ein *Issue*.
+
+. Repository klonen (wer schon lokal ein Repo angelegt hat: neu klonen — auf
+  `main` liegen jetzt die Vorlagen).
+. Pro Dokument einen Branch anlegen, z. B. `docs/projektantrag`.
+. Das Dokument gemeinsam ausfüllen. Jedes Teammitglied committet seinen
+  Anteil *selbst* — die git-Historie ist Teil der Beurteilung.
+. Lokal prüfen: `./local-convert.sh` (braucht nur Docker) und
+  `build/site/index.html` im Browser öffnen.
+. Pull Request nach `main` anlegen. In die Beschreibung `Closes #<Issue-Nr>`
+  schreiben, damit das Issue beim Merge automatisch geschlossen wird.
+. Der Pull Request ist die Abgabe. Ich gebe Feedback als Review; Korrekturen
+  macht ihr im selben Pull Request.
+
+[NOTE]
+====
+Prüft eure git-Konfiguration, bevor ihr committet. Commits, die keinem
+GitHub-Account zugeordnet werden können, zählen nicht als euer Beitrag.
+
+[source,bash]
+----
+git config --global user.name   "Vorname Nachname"
+git config --global user.email  "<eure E-Mail, die auch bei GitHub hinterlegt ist>"
+----
+====
+
+Commit-Messages nach https://htl-leo-projekte.github.io/project-checklist/#_commit_messages[Conventional Commits^],
+z. B. `docs: add initial situation to projektantrag`.
+
+== Projektantrag
+
+Muss enthalten:
+
+* Projekttitel, der das *Ergebnis* benennt — nicht die Technologie
+* Team mit Rollen und Verantwortlichkeiten
+* Auftraggeber
+* Ausgangslage: der Zustand *ohne* euer Projekt
+* Untersuchungsanliegen: welche Frage beantwortet das Projekt?
+* Geplantes Ergebnis mit Nachweis
+* Abgrenzung: was gehört ausdrücklich *nicht* dazu?
+* Aufwandsschätzung als Bandbreite (optimistisch / realistisch / pessimistisch)
+* Technologie mit Begründung
+
+== Projektauftrag
+
+Muss enthalten:
+
+* Ausgangslage und *Ist-Zustand* (Ablauf, Systeme, Plattform, Probleme)
+* *Prüfbare* Ziele (Z1, Z2, …) mit Art (Ergebnis-/Vorgehensziel) und Priorität
+* Nicht-Ziele
+* Stakeholder mit ihrem *Interesse*
+* Mengengerüst (Größenordnungen)
+* Mindestens drei Meilensteine mit Termin und Verantwortlichen
+* Rahmenbedingungen
+
+IMPORTANT: Nach meiner Freigabe wird der Projektauftrag mit dem Tag
+`projektauftrag-v1` eingefroren. Gegen diesen Stand wird am Ende abgenommen.
+
+== Pflichtenheft
+
+Muss enthalten:
+
+* Ausgangssituation, Istzustand, Problemstellung
+* Use-Case-Diagramm (PlantUML)
+* Funktionale Anforderungen: nummeriert (FA1, FA2, …), priorisiert, *prüfbar*
+* Wireframes für die wichtigsten Masken (PlantUML Salt oder Bild)
+* Nichtfunktionale Anforderungen: *messbar* formuliert
+* Ziele, Mengengerüst, Rahmenbedingungen
+* Abnahmekriterien mit Bezug auf die Anforderungsnummern
+
+== Beurteilung
+
+[cols="3,1",options="header"]
+|===
+|Kriterium |Gewicht
+
+|Vollständigkeit: alle geforderten Abschnitte ausgefüllt, kein `TODO` mehr
+|25 %
+
+|Inhaltliche Qualität: Ziele und Anforderungen prüfbar bzw. messbar,
+Abgrenzung schließt tatsächlich etwas aus
+|40 %
+
+|Konsistenz: Antrag, Auftrag und Pflichtenheft widersprechen sich nicht
+|15 %
+
+|Arbeitsweise: Pull Request, nachvollziehbare Commits aller Teammitglieder,
+Commit-Messages nach Konvention
+|10 %
+
+|Form: AsciiDoc baut fehlerfrei (CI grün), Rechtschreibung, Diagramme
+|10 %
+|===
+
+Verspätete Abgaben werden nur nach Rücksprache angenommen.

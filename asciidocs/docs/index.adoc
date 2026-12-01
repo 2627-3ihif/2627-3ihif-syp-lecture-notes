@@ -147,6 +147,10 @@ image::syp-projects.png[]
 
 == 2026-12-01
 
+=== Assignment: Projektantrag, Projektauftrag, Pflichtenheft
+
+IMPORTANT: Due *2026-12-15* — link:projektdokumente.html[Assignment and assessment criteria]
+
 === Issue
 
 In software engineering and project management (such as GitHub, GitLab, or Jira), an issue is the *generic umbrella term* for any tracked unit of work, problem, or discussion item in a project.
