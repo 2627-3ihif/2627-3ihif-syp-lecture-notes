@@ -149,7 +149,7 @@ image::syp-projects.png[]
 
 === Assignment: Projektantrag, Projektauftrag, Pflichtenheft
 
-IMPORTANT: Due *2026-12-15* — link:projektdokumente.html[Assignment and assessment criteria]
+IMPORTANT: Due *2026-12-15* — link:projektdokumente.html[Assignment and assessment criteria] · link:status.html[Status of the teams]
 
 === Issue
 

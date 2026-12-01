@@ -22,6 +22,8 @@ endif::backend-html5[]
 Abgegeben wird ausschließlich im Team-Repository (Pull Request nach `main`).
 ====
 
+Wo jedes Team gerade steht: link:status.html[Projektstatus].
+
 == Überblick
 
 [cols="1,2,2",options="header"]

@@ -1,0 +1,61 @@
+= Projektstatus 3ihif
+:icons: font
+:docinfo: shared
+
+ifdef::backend-html5[]
+icon:home[link=index.html]
+endif::backend-html5[]
+
+Stand: 01.12.2026 18:04 (wird automatisch aktualisiert)
+
+== Abgabe Projektdokumente (Abgabe 15.12.2026)
+
+link:projektdokumente.html[Aufgabenstellung]
+
+[cols="2,1,1,1,1",options="header"]
+|===
+|Team |Projektantrag |Projektauftrag |Pflichtenheft |Letzter Team-Commit auf `main`
+
+|Gruppe 1 – Fire Brigade
+|⬜ offen
+|⬜ offen
+|⬜ offen
+|24.11.2026
+
+|Gruppe 2 – Brass Band
+|⬜ offen
+|⬜ offen
+|⬜ offen
+|24.11.2026
+
+|Gruppe 3 – Restaurant
+|⬜ offen
+|⬜ offen
+|⬜ offen
+|–
+
+|Gruppe 4 – Cinema
+|⬜ offen
+|⬜ offen
+|⬜ offen
+|01.12.2026
+
+|Gruppe 5 – Driving School
+|⬜ offen
+|⬜ offen
+|⬜ offen
+|24.11.2026
+
+|Gruppe 6 – Winter Service
+|⬜ offen
+|⬜ offen
+|⬜ offen
+|24.11.2026
+
+|===
+
+Legende: ⬜ offen · 🟡 eingereicht · 🔁 Überarbeitung · ✅ akzeptiert
+
+* *eingereicht*: Pull Request mit `Closes #<Issue>` ist offen
+* *Überarbeitung*: im Review wurden Änderungen angefordert
+* *akzeptiert*: Pull Request gemergt, Issue geschlossen
