@@ -6,7 +6,7 @@ ifdef::backend-html5[]
 icon:home[link=index.html]
 endif::backend-html5[]
 
-Stand: 01.12.2026 18:04 (wird automatisch aktualisiert)
+Stand: 05.12.2026 19:37 (wird automatisch aktualisiert)
 
 == Abgabe Projektdokumente (Abgabe 15.12.2026)
 
