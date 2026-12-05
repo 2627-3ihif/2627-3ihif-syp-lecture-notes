@@ -1,13 +1,13 @@
-= Projektdokumente: Projektantrag, Projektauftrag, Pflichtenheft
+= Project Documents: Project Proposal, Project Charter, System Specification
 Thomas Stütz
-1.0.0, 2026-12-01
+1.1.0, 2026-12-05
 :icons: font
 :experimental:
 :sectnums:
 :docinfo: shared
 ifndef::imagesdir[:imagesdir: images]
 :toc: left
-:toc-title: Inhalt
+:toc-title: Contents
 
 ifdef::backend-html5[]
 icon:file-text-o[link=https://github.com/2627-3ihif/2627-3ihif-syp-lecture-notes/blob/main/asciidocs/docs/{docname}.adoc] ‏ ‏ ‎
@@ -17,133 +17,135 @@ endif::backend-html5[]
 
 [IMPORTANT]
 ====
-*Abgabe aller drei Dokumente: Dienstag, 15.12.2026, Unterrichtsbeginn.*
+*Due date for all three documents: Tuesday, 2026-12-15, start of lesson.*
 
-Abgegeben wird ausschließlich im Team-Repository (Pull Request nach `main`).
+Submission happens only in your team repository (pull request to `main`).
 ====
 
-Wo jedes Team gerade steht: link:status.html[Projektstatus].
+Where each team currently stands: link:status.html[project status].
 
-== Überblick
+== Overview
 
 [cols="1,2,2",options="header"]
 |===
-|Dokument |Frage |Datei im Team-Repo
+|Document |Question |File in the team repo
 
-|Projektantrag
-|*Ob* — Lohnt sich das Projekt, und was ist offen daran?
-|`docs/projektantrag.adoc`
+|Project proposal (Projektantrag)
+|*Whether* — Is the project worth doing, and what is still open about it?
+|`docs/project-proposal.adoc`
 
-|Projektauftrag
-|*Was genau, bis wann, mit wem* — verbindliche Vereinbarung mit dem Auftraggeber
-|`docs/projektauftrag.adoc`
+|Project charter (Projektauftrag)
+|*What exactly, by when, with whom* — binding agreement with the client
+|`docs/project-charter.adoc`
 
-|Pflichtenheft
-|*Was soll das System leisten* — prüfbare Anforderungen
-|`docs/pflichtenheft.adoc`
+|System specification (Pflichtenheft)
+|*What must the system do* — verifiable requirements
+|`docs/system-specification.adoc`
 |===
 
-Die Vorlagen liegen bereits in eurem Repository im Ordner `docs/`. Ersetzt
-jedes `TODO` durch euren Inhalt. Die Erklärungstexte unter den Überschriften
-dürfen (und sollen) gelöscht werden, sobald der Abschnitt ausgefüllt ist.
+The templates are already in your repository in the folder `docs/`. Replace
+every `TODO` with your content. The explanatory texts below the headings may
+(and should) be deleted once the section is filled in.
 
-TIP: Projektantrag und Projektauftrag folgen der Feldstruktur des
-Diplomarbeitsantrags. Was ihr hier übt, braucht ihr im 5. Jahrgang wieder.
+TIP: The project proposal and the project charter follow the field structure of
+the diploma thesis application (Diplomarbeitsantrag). What you practise here,
+you will need again in 5th grade. That is why the German terms are given in
+brackets.
 
-== Ablauf der Abgabe
+== Submission workflow
 
-In eurem Repository gibt es zu jedem Dokument ein *Issue*.
+In your repository there is an *issue* for each document.
 
-. Repository klonen (wer schon lokal ein Repo angelegt hat: neu klonen — auf
-  `main` liegen jetzt die Vorlagen).
-. Pro Dokument einen Branch anlegen, z. B. `docs/projektantrag`.
-. Das Dokument gemeinsam ausfüllen. Jedes Teammitglied committet seinen
-  Anteil *selbst* — die git-Historie ist Teil der Beurteilung.
-. Lokal prüfen: `./local-convert.sh` (braucht nur Docker) und
-  `build/site/index.html` im Browser öffnen.
-. Pull Request nach `main` anlegen. In die Beschreibung `Closes #<Issue-Nr>`
-  schreiben, damit das Issue beim Merge automatisch geschlossen wird.
-. Der Pull Request ist die Abgabe. Ich gebe Feedback als Review; Korrekturen
-  macht ihr im selben Pull Request.
+. Clone the repository (if you already have a local copy: `git pull` — the
+  templates are on `main`).
+. Create one branch per document, e.g. `docs/project-proposal`.
+. Fill in the document together. Every team member commits their own part
+  *themselves* — the git history is part of the assessment.
+. Check locally: `./local-convert.sh` (only needs Docker) and open
+  `build/site/index.html` in the browser.
+. Open a pull request to `main`. Write `Closes #<issue no.>` in the description
+  so the issue is closed automatically on merge.
+. The pull request is your submission. I give feedback as a review; you make
+  corrections in the same pull request.
 
 [NOTE]
 ====
-Prüft eure git-Konfiguration, bevor ihr committet. Commits, die keinem
-GitHub-Account zugeordnet werden können, zählen nicht als euer Beitrag.
+Check your git configuration before you commit. Commits that cannot be linked
+to a GitHub account do not count as your contribution.
 
 [source,bash]
 ----
-git config --global user.name   "Vorname Nachname"
-git config --global user.email  "<eure E-Mail, die auch bei GitHub hinterlegt ist>"
+git config --global user.name   "First Last"
+git config --global user.email  "<your email address, the one registered at GitHub>"
 ----
 ====
 
-Commit-Messages nach https://htl-leo-projekte.github.io/project-checklist/#_commit_messages[Conventional Commits^],
-z. B. `docs: add initial situation to projektantrag`.
+Commit messages follow https://htl-leo-projekte.github.io/project-checklist/#_commit_messages[Conventional Commits^],
+e.g. `docs: add initial situation to project proposal`.
 
-== Projektantrag
+== Project proposal (Projektantrag)
 
-Muss enthalten:
+Must contain:
 
-* Projekttitel, der das *Ergebnis* benennt — nicht die Technologie
-* Team mit Rollen und Verantwortlichkeiten
-* Auftraggeber
-* Ausgangslage: der Zustand *ohne* euer Projekt
-* Untersuchungsanliegen: welche Frage beantwortet das Projekt?
-* Geplantes Ergebnis mit Nachweis
-* Abgrenzung: was gehört ausdrücklich *nicht* dazu?
-* Aufwandsschätzung als Bandbreite (optimistisch / realistisch / pessimistisch)
-* Technologie mit Begründung
+* Project title that names the *result* — not the technology
+* Team with roles and responsibilities
+* Client
+* Initial situation: the state *without* your project
+* Research objective: which question does the project answer?
+* Planned deliverable with evidence
+* Out of scope: what is explicitly *not* part of it?
+* Effort estimate as a range (optimistic / realistic / pessimistic)
+* Technology with justification
 
-== Projektauftrag
+== Project charter (Projektauftrag)
 
-Muss enthalten:
+Must contain:
 
-* Ausgangslage und *Ist-Zustand* (Ablauf, Systeme, Plattform, Probleme)
-* *Prüfbare* Ziele (Z1, Z2, …) mit Art (Ergebnis-/Vorgehensziel) und Priorität
-* Nicht-Ziele
-* Stakeholder mit ihrem *Interesse*
-* Mengengerüst (Größenordnungen)
-* Mindestens drei Meilensteine mit Termin und Verantwortlichen
-* Rahmenbedingungen
+* Initial situation and *current state* (process, systems, platform, pain points)
+* *Verifiable* objectives (O1, O2, …) with type (result / process objective) and priority
+* Non-goals
+* Stakeholders with their *interest*
+* Volume estimate (orders of magnitude)
+* At least three milestones with due date and person responsible
+* Constraints
 
-IMPORTANT: Nach meiner Freigabe wird der Projektauftrag mit dem Tag
-`projektauftrag-v1` eingefroren. Gegen diesen Stand wird am Ende abgenommen.
+IMPORTANT: After my approval, the project charter is frozen with the tag
+`project-charter-v1`. At the end, the project is assessed against this version.
 
-== Pflichtenheft
+== System specification (Pflichtenheft)
 
-Muss enthalten:
+Must contain:
 
-* Ausgangssituation, Istzustand, Problemstellung
-* Use-Case-Diagramm (PlantUML)
-* Funktionale Anforderungen: nummeriert (FA1, FA2, …), priorisiert, *prüfbar*
-* Wireframes für die wichtigsten Masken (PlantUML Salt oder Bild)
-* Nichtfunktionale Anforderungen: *messbar* formuliert
-* Ziele, Mengengerüst, Rahmenbedingungen
-* Abnahmekriterien mit Bezug auf die Anforderungsnummern
+* Initial situation, current state, problem statement
+* Use case diagram (PlantUML)
+* Functional requirements: numbered (FR1, FR2, …), prioritised, *verifiable*
+* Wireframes for the most important screens (PlantUML Salt or image)
+* Non-functional requirements: phrased *measurably*
+* Objectives, volume estimate, constraints
+* Acceptance criteria referring to the requirement numbers
 
-== Beurteilung
+== Assessment
 
 [cols="3,1",options="header"]
 |===
-|Kriterium |Gewicht
+|Criterion |Weight
 
-|Vollständigkeit: alle geforderten Abschnitte ausgefüllt, kein `TODO` mehr
+|Completeness: all required sections filled in, no `TODO` left
 |25 %
 
-|Inhaltliche Qualität: Ziele und Anforderungen prüfbar bzw. messbar,
-Abgrenzung schließt tatsächlich etwas aus
+|Content quality: objectives and requirements verifiable or measurable,
+out-of-scope section actually excludes something
 |40 %
 
-|Konsistenz: Antrag, Auftrag und Pflichtenheft widersprechen sich nicht
+|Consistency: proposal, charter and specification do not contradict each other
 |15 %
 
-|Arbeitsweise: Pull Request, nachvollziehbare Commits aller Teammitglieder,
-Commit-Messages nach Konvention
+|Way of working: pull request, traceable commits by all team members,
+commit messages follow the convention
 |10 %
 
-|Form: AsciiDoc baut fehlerfrei (CI grün), Rechtschreibung, Diagramme
+|Form: AsciiDoc builds without errors (CI green), spelling, diagrams
 |10 %
 |===
 
-Verspätete Abgaben werden nur nach Rücksprache angenommen.
+Late submissions are only accepted after prior agreement.

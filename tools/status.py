@@ -4,7 +4,7 @@
 Progress only, no grades and no student names: the page is published publicly.
 Grades stay in Moodle.
 
-Status per document (issue in milestone "Abgabe Projektdokumente"):
+Status per document (issue in milestone "Project documents submission"):
   closed issue                                   -> accepted
   open PR closing the issue, changes requested   -> revision
   open PR closing the issue                      -> submitted
@@ -23,9 +23,9 @@ from zoneinfo import ZoneInfo
 
 ORG = "2627-3ihif"
 REPO_PREFIX = "2627-3ihif-syp-2627-3ihif-syp-group-"
-MILESTONE = "Abgabe Projektdokumente"
-DUE = "15.12.2026"
-DOCUMENTS = ["Projektantrag", "Projektauftrag", "Pflichtenheft"]
+MILESTONE = "Project documents submission"
+DUE = "2026-12-15"
+DOCUMENTS = ["Project proposal", "Project charter", "System specification"]
 GROUPS = {
     1: "Fire Brigade",
     2: "Brass Band",
@@ -39,11 +39,11 @@ TZ = ZoneInfo("Europe/Vienna")
 TEACHER_LOGINS = {"htl-leonding"}  # commits by these accounts are not team activity
 
 STATUS = {
-    "open": "⬜ offen",
-    "submitted": "🟡 eingereicht",
-    "revision": "🔁 Überarbeitung",
-    "accepted": "✅ akzeptiert",
-    "missing": "❓ Issue fehlt",
+    "open": "⬜ open",
+    "submitted": "🟡 submitted",
+    "revision": "🔁 revision",
+    "accepted": "✅ accepted",
+    "missing": "❓ issue missing",
 }
 
 QUERY = """
@@ -110,12 +110,12 @@ def last_activity(repo: dict) -> str:
         user = (commit["author"] or {}).get("user") or {}
         if user.get("login") not in TEACHER_LOGINS:
             ts = datetime.fromisoformat(commit["committedDate"].replace("Z", "+00:00"))
-            return ts.astimezone(TZ).strftime("%d.%m.%Y")
+            return ts.astimezone(TZ).strftime("%Y-%m-%d")
     return "–"
 
 
 def _without_timestamp(text: str) -> str:
-    return "\n".join(l for l in text.splitlines() if not l.startswith("Stand: "))
+    return "\n".join(l for l in text.splitlines() if not l.startswith("As of: "))
 
 
 def main() -> int:
@@ -124,9 +124,9 @@ def main() -> int:
         repo = fetch(f"{REPO_PREFIX}{n}")
         rows.append((n, project, [document_status(repo, d) for d in DOCUMENTS], last_activity(repo)))
 
-    now = datetime.now(timezone.utc).astimezone(TZ).strftime("%d.%m.%Y %H:%M")
+    now = datetime.now(timezone.utc).astimezone(TZ).strftime("%Y-%m-%d %H:%M")
     lines = [
-        "= Projektstatus 3ihif",
+        "= Project Status 3ihif",
         ":icons: font",
         ":docinfo: shared",
         "",
@@ -134,31 +134,31 @@ def main() -> int:
         "icon:home[link=index.html]",
         "endif::backend-html5[]",
         "",
-        f"Stand: {now} (wird automatisch aktualisiert)",
+        f"As of: {now}",
         "",
-        f"== {MILESTONE} (Abgabe {DUE})",
+        f"== {MILESTONE} (due {DUE})",
         "",
-        "link:projektdokumente.html[Aufgabenstellung]",
+        "link:projektdokumente.html[Assignment]",
         "",
         '[cols="2,1,1,1,1",options="header"]',
         "|===",
-        "|Team |" + " |".join(DOCUMENTS) + " |Letzter Team-Commit auf `main`",
+        "|Team |" + " |".join(DOCUMENTS) + " |Last team commit on `main`",
         "",
     ]
     for n, project, states, activity in rows:
-        lines.append(f"|Gruppe {n} – {project}")
+        lines.append(f"|Group {n} – {project}")
         lines.extend(f"|{STATUS[s]}" for s in states)
         lines.append(f"|{activity}")
         lines.append("")
     lines += [
         "|===",
         "",
-        "Legende: "
+        "Legend: "
         + " · ".join(STATUS[k] for k in ("open", "submitted", "revision", "accepted")),
         "",
-        "* *eingereicht*: Pull Request mit `Closes #<Issue>` ist offen",
-        "* *Überarbeitung*: im Review wurden Änderungen angefordert",
-        "* *akzeptiert*: Pull Request gemergt, Issue geschlossen",
+        "* *submitted*: pull request with `Closes #<issue>` is open",
+        "* *revision*: changes were requested in the review",
+        "* *accepted*: pull request merged, issue closed",
         "",
     ]
     content = "\n".join(lines)

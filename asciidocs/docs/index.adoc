@@ -147,7 +147,7 @@ image::syp-projects.png[]
 
 == 2026-12-01
 
-=== Assignment: Projektantrag, Projektauftrag, Pflichtenheft
+=== Assignment: project proposal, project charter, system specification
 
 IMPORTANT: Due *2026-12-15* — link:projektdokumente.html[Assignment and assessment criteria] · link:status.html[Status of the teams]
 

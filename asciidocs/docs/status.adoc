@@ -1,4 +1,4 @@
-= Projektstatus 3ihif
+= Project Status 3ihif
 :icons: font
 :docinfo: shared
 
@@ -6,56 +6,56 @@ ifdef::backend-html5[]
 icon:home[link=index.html]
 endif::backend-html5[]
 
-Stand: 05.12.2026 19:37 (wird automatisch aktualisiert)
+As of: 2026-12-05 19:51
 
-== Abgabe Projektdokumente (Abgabe 15.12.2026)
+== Project documents submission (due 2026-12-15)
 
-link:projektdokumente.html[Aufgabenstellung]
+link:projektdokumente.html[Assignment]
 
 [cols="2,1,1,1,1",options="header"]
 |===
-|Team |Projektantrag |Projektauftrag |Pflichtenheft |Letzter Team-Commit auf `main`
+|Team |Project proposal |Project charter |System specification |Last team commit on `main`
 
-|Gruppe 1 – Fire Brigade
-|⬜ offen
-|⬜ offen
-|⬜ offen
-|24.11.2026
+|Group 1 – Fire Brigade
+|⬜ open
+|⬜ open
+|⬜ open
+|2026-11-24
 
-|Gruppe 2 – Brass Band
-|⬜ offen
-|⬜ offen
-|⬜ offen
-|24.11.2026
+|Group 2 – Brass Band
+|⬜ open
+|⬜ open
+|⬜ open
+|2026-11-24
 
-|Gruppe 3 – Restaurant
-|⬜ offen
-|⬜ offen
-|⬜ offen
+|Group 3 – Restaurant
+|⬜ open
+|⬜ open
+|⬜ open
 |–
 
-|Gruppe 4 – Cinema
-|⬜ offen
-|⬜ offen
-|⬜ offen
-|01.12.2026
+|Group 4 – Cinema
+|⬜ open
+|⬜ open
+|⬜ open
+|2026-12-01
 
-|Gruppe 5 – Driving School
-|⬜ offen
-|⬜ offen
-|⬜ offen
-|24.11.2026
+|Group 5 – Driving School
+|⬜ open
+|⬜ open
+|⬜ open
+|2026-11-24
 
-|Gruppe 6 – Winter Service
-|⬜ offen
-|⬜ offen
-|⬜ offen
-|24.11.2026
+|Group 6 – Winter Service
+|⬜ open
+|⬜ open
+|⬜ open
+|2026-11-24
 
 |===
 
-Legende: ⬜ offen · 🟡 eingereicht · 🔁 Überarbeitung · ✅ akzeptiert
+Legend: ⬜ open · 🟡 submitted · 🔁 revision · ✅ accepted
 
-* *eingereicht*: Pull Request mit `Closes #<Issue>` ist offen
-* *Überarbeitung*: im Review wurden Änderungen angefordert
-* *akzeptiert*: Pull Request gemergt, Issue geschlossen
+* *submitted*: pull request with `Closes #<issue>` is open
+* *revision*: changes were requested in the review
+* *accepted*: pull request merged, issue closed
