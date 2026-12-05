@@ -7,7 +7,7 @@
 <meta name="generator" content="Asciidoctor 2.0.20">
 <meta name="author" content="Thomas Stütz">
 <link rel="icon" type="image/png" href="themes/favicon.png">
-<title>Projektdokumente: Projektantrag, Projektauftrag, Pflichtenheft</title>
+<title>Project Documents: Project Proposal, Project Charter, System Specification</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic%7CNoto+Serif:400,400italic,700,700italic%7CDroid+Sans+Mono:400,700">
 <style>
 /*! Asciidoctor default stylesheet | MIT License | https://asciidoctor.org */
@@ -561,21 +561,21 @@ pre.rouge .gs {
 </head>
 <body class="article toc2 toc-left">
 <div id="header">
-<h1>Projektdokumente: Projektantrag, Projektauftrag, Pflichtenheft</h1>
+<h1>Project Documents: Project Proposal, Project Charter, System Specification</h1>
 <div class="details">
 <span id="author" class="author">Thomas Stütz</span><br>
-<span id="revnumber">version 1.0.0,</span>
-<span id="revdate">2026-12-01</span>
+<span id="revnumber">version 1.1.0,</span>
+<span id="revdate">2026-12-05</span>
 </div>
 <div id="toc" class="toc2">
-<div id="toctitle">Inhalt</div>
+<div id="toctitle">Contents</div>
 <ul class="sectlevel1">
-<li><a href="#_überblick">1. Überblick</a></li>
-<li><a href="#_ablauf_der_abgabe">2. Ablauf der Abgabe</a></li>
-<li><a href="#_projektantrag">3. Projektantrag</a></li>
-<li><a href="#_projektauftrag">4. Projektauftrag</a></li>
-<li><a href="#_pflichtenheft">5. Pflichtenheft</a></li>
-<li><a href="#_beurteilung">6. Beurteilung</a></li>
+<li><a href="#_overview">1. Overview</a></li>
+<li><a href="#_submission_workflow">2. Submission workflow</a></li>
+<li><a href="#_project_proposal_projektantrag">3. Project proposal (Projektantrag)</a></li>
+<li><a href="#_project_charter_projektauftrag">4. Project charter (Projektauftrag)</a></li>
+<li><a href="#_system_specification_pflichtenheft">5. System specification (Pflichtenheft)</a></li>
+<li><a href="#_assessment">6. Assessment</a></li>
 </ul>
 </div>
 </div>
@@ -595,22 +595,22 @@ pre.rouge .gs {
 </td>
 <td class="content">
 <div class="paragraph">
-<p><strong>Abgabe aller drei Dokumente: Dienstag, 15.12.2026, Unterrichtsbeginn.</strong></p>
+<p><strong>Due date for all three documents: Tuesday, 2026-12-15, start of lesson.</strong></p>
 </div>
 <div class="paragraph">
-<p>Abgegeben wird ausschließlich im Team-Repository (Pull Request nach <code>main</code>).</p>
+<p>Submission happens only in your team repository (pull request to <code>main</code>).</p>
 </div>
 </td>
 </tr>
 </table>
 </div>
 <div class="paragraph">
-<p>Wo jedes Team gerade steht: <a href="status.html">Projektstatus</a>.</p>
+<p>Where each team currently stands: <a href="status.html">project status</a>.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_überblick"><a class="anchor" href="#_überblick"></a>1. Überblick</h2>
+<h2 id="_overview"><a class="anchor" href="#_overview"></a>1. Overview</h2>
 <div class="sectionbody">
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
@@ -620,33 +620,33 @@ pre.rouge .gs {
 </colgroup>
 <thead>
 <tr>
-<th class="tableblock halign-left valign-top">Dokument</th>
-<th class="tableblock halign-left valign-top">Frage</th>
-<th class="tableblock halign-left valign-top">Datei im Team-Repo</th>
+<th class="tableblock halign-left valign-top">Document</th>
+<th class="tableblock halign-left valign-top">Question</th>
+<th class="tableblock halign-left valign-top">File in the team repo</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Projektantrag</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Ob</strong> — Lohnt sich das Projekt, und was ist offen daran?</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code>docs/projektantrag.adoc</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Project proposal (Projektantrag)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Whether</strong> — Is the project worth doing, and what is still open about it?</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>docs/project-proposal.adoc</code></p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Projektauftrag</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Was genau, bis wann, mit wem</strong> — verbindliche Vereinbarung mit dem Auftraggeber</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code>docs/projektauftrag.adoc</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Project charter (Projektauftrag)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>What exactly, by when, with whom</strong> — binding agreement with the client</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>docs/project-charter.adoc</code></p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Pflichtenheft</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Was soll das System leisten</strong> — prüfbare Anforderungen</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code>docs/pflichtenheft.adoc</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">System specification (Pflichtenheft)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>What must the system do</strong> — verifiable requirements</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>docs/system-specification.adoc</code></p></td>
 </tr>
 </tbody>
 </table>
 <div class="paragraph">
-<p>Die Vorlagen liegen bereits in eurem Repository im Ordner <code>docs/</code>. Ersetzt
-jedes <code>TODO</code> durch euren Inhalt. Die Erklärungstexte unter den Überschriften
-dürfen (und sollen) gelöscht werden, sobald der Abschnitt ausgefüllt ist.</p>
+<p>The templates are already in your repository in the folder <code>docs/</code>. Replace
+every <code>TODO</code> with your content. The explanatory texts below the headings may
+(and should) be deleted once the section is filled in.</p>
 </div>
 <div class="admonitionblock tip">
 <table>
@@ -655,8 +655,10 @@ dürfen (und sollen) gelöscht werden, sobald der Abschnitt ausgefüllt ist.</p>
 <i class="fa icon-tip" title="Tip"></i>
 </td>
 <td class="content">
-Projektantrag und Projektauftrag folgen der Feldstruktur des
-Diplomarbeitsantrags. Was ihr hier übt, braucht ihr im 5. Jahrgang wieder.
+The project proposal and the project charter follow the field structure of
+the diploma thesis application (Diplomarbeitsantrag). What you practise here,
+you will need again in 5th grade. That is why the German terms are given in
+brackets.
 </td>
 </tr>
 </table>
@@ -664,35 +666,35 @@ Diplomarbeitsantrags. Was ihr hier übt, braucht ihr im 5. Jahrgang wieder.
 </div>
 </div>
 <div class="sect1">
-<h2 id="_ablauf_der_abgabe"><a class="anchor" href="#_ablauf_der_abgabe"></a>2. Ablauf der Abgabe</h2>
+<h2 id="_submission_workflow"><a class="anchor" href="#_submission_workflow"></a>2. Submission workflow</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>In eurem Repository gibt es zu jedem Dokument ein <strong>Issue</strong>.</p>
+<p>In your repository there is an <strong>issue</strong> for each document.</p>
 </div>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Repository klonen (wer schon lokal ein Repo angelegt hat: neu klonen — auf
-<code>main</code> liegen jetzt die Vorlagen).</p>
+<p>Clone the repository (if you already have a local copy: <code>git pull</code> — the
+templates are on <code>main</code>).</p>
 </li>
 <li>
-<p>Pro Dokument einen Branch anlegen, z. B. <code>docs/projektantrag</code>.</p>
+<p>Create one branch per document, e.g. <code>docs/project-proposal</code>.</p>
 </li>
 <li>
-<p>Das Dokument gemeinsam ausfüllen. Jedes Teammitglied committet seinen
-Anteil <strong>selbst</strong> — die git-Historie ist Teil der Beurteilung.</p>
+<p>Fill in the document together. Every team member commits their own part
+<strong>themselves</strong> — the git history is part of the assessment.</p>
 </li>
 <li>
-<p>Lokal prüfen: <code>./local-convert.sh</code> (braucht nur Docker) und
-<code>build/site/index.html</code> im Browser öffnen.</p>
+<p>Check locally: <code>./local-convert.sh</code> (only needs Docker) and open
+<code>build/site/index.html</code> in the browser.</p>
 </li>
 <li>
-<p>Pull Request nach <code>main</code> anlegen. In die Beschreibung <code>Closes #&lt;Issue-Nr&gt;</code>
-schreiben, damit das Issue beim Merge automatisch geschlossen wird.</p>
+<p>Open a pull request to <code>main</code>. Write <code>Closes #&lt;issue no.&gt;</code> in the description
+so the issue is closed automatically on merge.</p>
 </li>
 <li>
-<p>Der Pull Request ist die Abgabe. Ich gebe Feedback als Review; Korrekturen
-macht ihr im selben Pull Request.</p>
+<p>The pull request is your submission. I give feedback as a review; you make
+corrections in the same pull request.</p>
 </li>
 </ol>
 </div>
@@ -704,13 +706,13 @@ macht ihr im selben Pull Request.</p>
 </td>
 <td class="content">
 <div class="paragraph">
-<p>Prüft eure git-Konfiguration, bevor ihr committet. Commits, die keinem
-GitHub-Account zugeordnet werden können, zählen nicht als euer Beitrag.</p>
+<p>Check your git configuration before you commit. Commits that cannot be linked
+to a GitHub account do not count as your contribution.</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="rouge highlight"><code data-lang="bash">git config <span class="nt">--global</span> user.name   <span class="s2">"Vorname Nachname"</span>
-git config <span class="nt">--global</span> user.email  <span class="s2">"&lt;eure E-Mail, die auch bei GitHub hinterlegt ist&gt;"</span></code></pre>
+<pre class="rouge highlight"><code data-lang="bash">git config <span class="nt">--global</span> user.name   <span class="s2">"First Last"</span>
+git config <span class="nt">--global</span> user.email  <span class="s2">"&lt;your email address, the one registered at GitHub&gt;"</span></code></pre>
 </div>
 </div>
 </td>
@@ -718,78 +720,78 @@ git config <span class="nt">--global</span> user.email  <span class="s2">"&lt;eu
 </table>
 </div>
 <div class="paragraph">
-<p>Commit-Messages nach <a href="https://htl-leo-projekte.github.io/project-checklist/#_commit_messages" target="_blank" rel="noopener">Conventional Commits</a>,
-z. B. <code>docs: add initial situation to projektantrag</code>.</p>
+<p>Commit messages follow <a href="https://htl-leo-projekte.github.io/project-checklist/#_commit_messages" target="_blank" rel="noopener">Conventional Commits</a>,
+e.g. <code>docs: add initial situation to project proposal</code>.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_projektantrag"><a class="anchor" href="#_projektantrag"></a>3. Projektantrag</h2>
+<h2 id="_project_proposal_projektantrag"><a class="anchor" href="#_project_proposal_projektantrag"></a>3. Project proposal (Projektantrag)</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Muss enthalten:</p>
+<p>Must contain:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Projekttitel, der das <strong>Ergebnis</strong> benennt — nicht die Technologie</p>
+<p>Project title that names the <strong>result</strong> — not the technology</p>
 </li>
 <li>
-<p>Team mit Rollen und Verantwortlichkeiten</p>
+<p>Team with roles and responsibilities</p>
 </li>
 <li>
-<p>Auftraggeber</p>
+<p>Client</p>
 </li>
 <li>
-<p>Ausgangslage: der Zustand <strong>ohne</strong> euer Projekt</p>
+<p>Initial situation: the state <strong>without</strong> your project</p>
 </li>
 <li>
-<p>Untersuchungsanliegen: welche Frage beantwortet das Projekt?</p>
+<p>Research objective: which question does the project answer?</p>
 </li>
 <li>
-<p>Geplantes Ergebnis mit Nachweis</p>
+<p>Planned deliverable with evidence</p>
 </li>
 <li>
-<p>Abgrenzung: was gehört ausdrücklich <strong>nicht</strong> dazu?</p>
+<p>Out of scope: what is explicitly <strong>not</strong> part of it?</p>
 </li>
 <li>
-<p>Aufwandsschätzung als Bandbreite (optimistisch / realistisch / pessimistisch)</p>
+<p>Effort estimate as a range (optimistic / realistic / pessimistic)</p>
 </li>
 <li>
-<p>Technologie mit Begründung</p>
+<p>Technology with justification</p>
 </li>
 </ul>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_projektauftrag"><a class="anchor" href="#_projektauftrag"></a>4. Projektauftrag</h2>
+<h2 id="_project_charter_projektauftrag"><a class="anchor" href="#_project_charter_projektauftrag"></a>4. Project charter (Projektauftrag)</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Muss enthalten:</p>
+<p>Must contain:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Ausgangslage und <strong>Ist-Zustand</strong> (Ablauf, Systeme, Plattform, Probleme)</p>
+<p>Initial situation and <strong>current state</strong> (process, systems, platform, pain points)</p>
 </li>
 <li>
-<p><strong>Prüfbare</strong> Ziele (Z1, Z2, …) mit Art (Ergebnis-/Vorgehensziel) und Priorität</p>
+<p><strong>Verifiable</strong> objectives (O1, O2, …) with type (result / process objective) and priority</p>
 </li>
 <li>
-<p>Nicht-Ziele</p>
+<p>Non-goals</p>
 </li>
 <li>
-<p>Stakeholder mit ihrem <strong>Interesse</strong></p>
+<p>Stakeholders with their <strong>interest</strong></p>
 </li>
 <li>
-<p>Mengengerüst (Größenordnungen)</p>
+<p>Volume estimate (orders of magnitude)</p>
 </li>
 <li>
-<p>Mindestens drei Meilensteine mit Termin und Verantwortlichen</p>
+<p>At least three milestones with due date and person responsible</p>
 </li>
 <li>
-<p>Rahmenbedingungen</p>
+<p>Constraints</p>
 </li>
 </ul>
 </div>
@@ -800,8 +802,8 @@ z. B. <code>docs: add initial situation to projektantrag</code>.</p>
 <i class="fa icon-important" title="Important"></i>
 </td>
 <td class="content">
-Nach meiner Freigabe wird der Projektauftrag mit dem Tag
-<code>projektauftrag-v1</code> eingefroren. Gegen diesen Stand wird am Ende abgenommen.
+After my approval, the project charter is frozen with the tag
+<code>project-charter-v1</code>. At the end, the project is assessed against this version.
 </td>
 </tr>
 </table>
@@ -809,40 +811,40 @@ Nach meiner Freigabe wird der Projektauftrag mit dem Tag
 </div>
 </div>
 <div class="sect1">
-<h2 id="_pflichtenheft"><a class="anchor" href="#_pflichtenheft"></a>5. Pflichtenheft</h2>
+<h2 id="_system_specification_pflichtenheft"><a class="anchor" href="#_system_specification_pflichtenheft"></a>5. System specification (Pflichtenheft)</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Muss enthalten:</p>
+<p>Must contain:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Ausgangssituation, Istzustand, Problemstellung</p>
+<p>Initial situation, current state, problem statement</p>
 </li>
 <li>
-<p>Use-Case-Diagramm (PlantUML)</p>
+<p>Use case diagram (PlantUML)</p>
 </li>
 <li>
-<p>Funktionale Anforderungen: nummeriert (FA1, FA2, …), priorisiert, <strong>prüfbar</strong></p>
+<p>Functional requirements: numbered (FR1, FR2, …), prioritised, <strong>verifiable</strong></p>
 </li>
 <li>
-<p>Wireframes für die wichtigsten Masken (PlantUML Salt oder Bild)</p>
+<p>Wireframes for the most important screens (PlantUML Salt or image)</p>
 </li>
 <li>
-<p>Nichtfunktionale Anforderungen: <strong>messbar</strong> formuliert</p>
+<p>Non-functional requirements: phrased <strong>measurably</strong></p>
 </li>
 <li>
-<p>Ziele, Mengengerüst, Rahmenbedingungen</p>
+<p>Objectives, volume estimate, constraints</p>
 </li>
 <li>
-<p>Abnahmekriterien mit Bezug auf die Anforderungsnummern</p>
+<p>Acceptance criteria referring to the requirement numbers</p>
 </li>
 </ul>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_beurteilung"><a class="anchor" href="#_beurteilung"></a>6. Beurteilung</h2>
+<h2 id="_assessment"><a class="anchor" href="#_assessment"></a>6. Assessment</h2>
 <div class="sectionbody">
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
@@ -851,45 +853,45 @@ Nach meiner Freigabe wird der Projektauftrag mit dem Tag
 </colgroup>
 <thead>
 <tr>
-<th class="tableblock halign-left valign-top">Kriterium</th>
-<th class="tableblock halign-left valign-top">Gewicht</th>
+<th class="tableblock halign-left valign-top">Criterion</th>
+<th class="tableblock halign-left valign-top">Weight</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Vollständigkeit: alle geforderten Abschnitte ausgefüllt, kein <code>TODO</code> mehr</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Completeness: all required sections filled in, no <code>TODO</code> left</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">25 %</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Inhaltliche Qualität: Ziele und Anforderungen prüfbar bzw. messbar,
-Abgrenzung schließt tatsächlich etwas aus</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Content quality: objectives and requirements verifiable or measurable,
+out-of-scope section actually excludes something</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">40 %</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Konsistenz: Antrag, Auftrag und Pflichtenheft widersprechen sich nicht</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Consistency: proposal, charter and specification do not contradict each other</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">15 %</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Arbeitsweise: Pull Request, nachvollziehbare Commits aller Teammitglieder,
-Commit-Messages nach Konvention</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Way of working: pull request, traceable commits by all team members,
+commit messages follow the convention</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">10 %</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Form: AsciiDoc baut fehlerfrei (CI grün), Rechtschreibung, Diagramme</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Form: AsciiDoc builds without errors (CI green), spelling, diagrams</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">10 %</p></td>
 </tr>
 </tbody>
 </table>
 <div class="paragraph">
-<p>Verspätete Abgaben werden nur nach Rücksprache angenommen.</p>
+<p>Late submissions are only accepted after prior agreement.</p>
 </div>
 </div>
 </div>
 </div>
 <div id="footer">
 <div id="footer-text">
-Version 1.0.0<br>
-Last updated 2026-12-05 18:37:19 UTC
+Version 1.1.0<br>
+Last updated 2026-12-05 18:51:42 UTC
 </div>
 </div>
 </body>
