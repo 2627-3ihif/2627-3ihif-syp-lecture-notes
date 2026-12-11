@@ -6,7 +6,7 @@ ifdef::backend-html5[]
 icon:home[link=index.html]
 endif::backend-html5[]
 
-As of: 2026-12-05 19:51
+As of: 2026-12-11 06:03
 
 == Project documents submission (due 2026-12-15)
 
@@ -29,7 +29,7 @@ link:projektdokumente.html[Assignment]
 |2026-11-24
 
 |Group 3 – Restaurant
-|⬜ open
+|🟡 submitted
 |⬜ open
 |⬜ open
 |–
