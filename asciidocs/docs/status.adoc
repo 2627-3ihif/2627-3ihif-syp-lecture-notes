@@ -6,7 +6,7 @@ ifdef::backend-html5[]
 icon:home[link=index.html]
 endif::backend-html5[]
 
-As of: 2026-12-13 06:02
+As of: 2026-12-15 06:03
 
 == Project documents submission (due 2026-12-15)
 
@@ -23,16 +23,16 @@ link:projektdokumente.html[Assignment]
 |2026-11-24
 
 |Group 2 – Brass Band
-|⬜ open
-|⬜ open
+|🟡 submitted
+|🟡 submitted
 |⬜ open
 |2026-11-24
 
 |Group 3 – Restaurant
 |🟡 submitted
 |🟡 submitted
-|⬜ open
-|–
+|🟡 submitted
+|2026-12-14
 
 |Group 4 – Cinema
 |🟡 submitted
@@ -41,15 +41,15 @@ link:projektdokumente.html[Assignment]
 |2026-12-01
 
 |Group 5 – Driving School
-|⬜ open
-|⬜ open
-|⬜ open
+|🟡 submitted
+|🟡 submitted
+|🟡 submitted
 |2026-11-24
 
 |Group 6 – Winter Service
 |🟡 submitted
 |⬜ open
-|⬜ open
+|🟡 submitted
 |2026-11-24
 
 |===
