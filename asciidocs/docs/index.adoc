@@ -40,6 +40,80 @@ Provider ... github, gitlab, bitbucket, ...
 
 === Lesson 1
 
+[#student-notes-2026-09-22]
+=== Student notes (handwritten)
+
+[discrete]
+==== Notes from the teacher
+
+* The lecture notes and all course content are at https://3ihif.stuetz.info[3ihif.stuetz.info]. Moodle is only used for the grades.
+* Always look at the questions and learn them before the lessons.
+* Grading:
+** 50 % project
+** 50 % tests
+** The questions (quizzes) only count if you are between two grades.
+* Homework: you only get a plus if you can explain what you did, but you get a minus if you don't do it.
+* Do the tutorial for starting a Git repository at home.
+* In Git graphs, "index" means the staging area.
+* Rules for files in projects: never use uppercase letters in file names, and don't use German special characters (ä, ö, ü, ß) either.
+
+[discrete]
+==== Linux and the cloud
+
+Linux experience is important for the job market.
+The cloud is simply a PC in a data center that you connect to via SSH.
+Linux is modular: it can also be very small, for example in a washing machine, and it doesn't necessarily need a graphical interface like Windows has.
+You can even "build" your own Linux with extensions.
+
+[discrete]
+==== Important terms
+
+Protocol:: Rules for communication.
+IDE:: Integrated Development Environment – an environment for coding with a lot of functionality built in.
+Container:: For example Docker.
+SSH:: Secure Shell – used to connect to a server without everyone being able to see the data.
+Spring Boot and React:: Programming frameworks: Spring Boot for the backend, React for the frontend.
+Legacy system:: An old system.
+
+[discrete]
+==== Projects
+
+A project is unique, time-bound and goal-directed.
+
+* *Governance* means the goals, milestones, deliverables and responsibilities – things that are set outside of the project itself.
+* A *specification* is the technical description.
+* The steps are: Problem → Design → Implementation → Test.
+* The initial situation never already includes a solution.
+* *Quality* is good if the result is exactly what people want.
+
+[discrete]
+==== Git
+
+Git is a version control system.
+You won't lose old code when you make changes, people can cooperate, and every change can be assigned to a person.
+
+The way files move in Git:
+working copy → `git add` → staging area → `git commit` → local repo → `git push` → remote repo.
+In the other direction you use restore, pull and clone.
+
+Git's architecture is *distributed*: every laptop has its own local repo.
+The disadvantage of a centralized system is that no one can work without internet.
+
+* *Working tree* = the files we are working with.
+* `git add` = choosing (marking) which files to commit.
+* `git commit` = a record of ALL files and data. A commit always needs a message!
+* With add and commit (and push) our changes get into the common repo.
+* Never touch the `.git` folder!
+* NEVER put passwords into repos.
+
+[%collapsible]
+.Handwritten original
+====
+image::handwritten/2026-09-22-1.jpg[Handwritten notes 2026-09-22, page 1]
+
+image::handwritten/2026-09-22-2.jpg[Handwritten notes 2026-09-22/29, page 2]
+====
+
 == 2026-09-29
 
 
@@ -69,6 +143,61 @@ Provider ... github, gitlab, bitbucket, ...
 * 7 teams
 * topics will be provided by the teacher
 
+[#student-notes-2026-09-29]
+=== Student notes (handwritten)
+
+[discrete]
+==== Notes from the teacher
+
+* Homework: don't delete your branches – he might check them.
+* In the JavaFX project we also need to know HOW to code it.
+* Normally you should NEVER write code without unit tests.
+* Homework: think about a topic for a project. It should be easy for us.
+* Tip: you can try Ollama (AI) for free, and get the Google Gemini student pack for free.
+
+[discrete]
+==== Creativity methods
+
+Brainstorming:: Rules: no criticism, quantity is more important than quality, wild ideas are good, and you build on what others have said.
+Mind maps:: Also good (for example with PlantUML), because they give a better overview.
+Bionics / biomimetics:: Look at nature and how it solved the problem.
+Delphi method:: Experts each write something down. It is collected, summarized and published. Then they reconsider and everyone writes a final opinion. This is repeated for several rounds until there is one common opinion.
+6-3-5 method:: 6 people each write 3 ideas in 5 minutes, then pass them on to the next person. This is repeated 6 times.
+
+The three constraints of a project are *resources*, *scope* and *time*.
+
+[discrete]
+==== Branching and merging
+
+When you work for a customer, you DO use versioning.
+The problem is that several people want to work on the same project at the same time – the solution is branching and merging.
+
+* A *branch* lets us work on something without disturbing everyone else. We can commit work for a feature even when it doesn't work yet.
+* There are two kinds of merges: a *fast-forward* merge and a *true merge*.
+* A *pull request* is a request to merge branches, with the possibility to discuss it.
+* A *fork* is your own copy of a repo on your account. For example, we can fork the last free version of a project and use that.
+* *Git* is the technology. A *Git provider* hosts this technology and provides it to customers.
+* *Hotfix vs. bugfix*: a hotfix must happen very fast.
+* NEVER commit and push a version that doesn't work.
+
+[discrete]
+==== Writing good code
+
+When programming it's important to code:
+
+* efficiently and readably,
+* with the right syntax,
+* with tests (JUnit and assertions),
+* and knowing what you're trying to get.
+
+[%collapsible]
+.Handwritten original
+====
+image::handwritten/2026-09-22-2.jpg[Handwritten notes 2026-09-22/29, page 2]
+
+image::handwritten/2026-09-29-1.jpg[Handwritten notes 2026-09-29, branching and merging]
+====
+
 
 
 
@@ -89,6 +218,54 @@ image::https://htl-leonding-college.github.io/git-lecture-notes/images/fork-and-
 === Lesson 5: Theory: Eliciting requirements from people and documents
 
 === Lesson 14: Practice: What containers solve
+
+[#student-notes-2026-10-06]
+=== Student notes (handwritten)
+
+[discrete]
+==== Text formats
+
+Markdown:: A markup language and a formatting tool.
+AsciiDoctor:: Similar to Markdown, but Markdown is probably better for AI.
+CSV:: Comma-Separated Values. (In German settings, semicolons are often used instead of commas.)
+
+[discrete]
+==== Project management
+
+* A *shareholder* is roughly the owner. A *stakeholder* is anyone who is affected by the project, or thinks they are affected.
+* A goals agreement answers four questions: *What for? For whom? What is the result? What are the criteria for the result?*
+* We can also define *non-goals*. They are not a promise, just a statement.
+* Companies can measure how employees feel at the company, for example with the fluctuation rate (how many people quit) or sick days.
+* *Legacy* means the inherited, old stuff.
+
+[discrete]
+==== Linux
+
+* *Alpine* is a very small Linux distribution.
+* A *distribution* is roughly like a version: the kernel is always the same, but the applications change.
+* *CLI* = Command Line Interface, also called terminal or command line.
+* A *package manager* looks for and installs updates of your software automatically, e.g. `brew` or `apt`.
+
+[discrete]
+==== Docker
+
+Docker separates applications from each other, like a VM, but it is way faster.
+The difference is that the operating systems are still connected and have to use the same kernel.
+You can only use the software inside Docker over ports.
+Podman is an alternative that works like Docker.
+
+The components of Docker:
+
+Image:: Immutable files, e.g. the files of an operating system.
+Container:: Files and a running process. A container gets a copy of the immutable files of an image. An operating system runs inside it, but there is no window manager – you have to work with the CLI.
+Volume:: A file on your PC that Docker uses. If we delete the volume, we delete the file.
+Docker registry:: The place where the images live.
+
+[%collapsible]
+.Handwritten original
+====
+image::handwritten/2026-10-06-1.jpg[Handwritten notes 2026-10-06]
+====
 
 
 == 2026-10-13
@@ -120,6 +297,58 @@ image::https://htl-leonding-college.github.io/git-lecture-notes/images/fork-and-
 
 === Lesson 6: Theory and Practice (asciidoc)
 === Lesson 7: Theory and Practice
+
+[#student-notes-2026-11-03]
+=== Student notes (handwritten)
+
+[discrete]
+==== Notes from the teacher
+
+* Keycloak: study how and why it is used.
+
+[discrete]
+==== How programs run
+
+The most common CPU architectures are Intel and ARM.
+
+A Java program is translated by the Java compiler into *bytecode*, which runs on the *JVM*.
+A C# program is translated by the C# compiler into *MSIL*, which runs on the *CLR*.
+Both the JVM and the CLR run on the operating system, which runs on the hardware.
+
+* A *compiler* takes the text and turns it into a binary, e.g. Java, C#.
+* An *interpreter* processes every line into a machine-readable line, e.g. JavaScript.
+* A *native binary* is specific (native) to one processor.
+
+[discrete]
+==== AI
+
+LLM:: Large Language Model.
+AI agent:: A piece of software that communicates with the model (LLM).
+Prompt:: The request text for the agent.
+Harness:: Connects software tools (e.g. with MCP) and the LLM, and delivers the context, the prompt etc. to the LLM.
+JSON:: JavaScript Object Notation.
+
+[discrete]
+==== Logins and users
+
+* *Credentials* = username and password.
+* If we need an AI to log in somewhere for us, we create an SSH key.
+* *Keycloak* is software to manage all your users and their passwords.
+
+[discrete]
+==== Other terms
+
+`.gitkeep`:: Git doesn't save empty folders, so we put an empty `.gitkeep` file into them so Git still saves them.
+Status:: Non-consuming, a state.
+Dashboard:: A place where we see important information.
+Stack:: Literally a "Stapel" (pile), e.g. of operating system and software layers.
+PostgreSQL:: A small, good database software.
+
+[%collapsible]
+.Handwritten original
+====
+image::handwritten/2026-11-03-1.jpg[Handwritten notes 2026-11-03]
+====
 
 
 == 2026-11-17
@@ -179,6 +408,68 @@ homework: read this and work through the tutorial
 === Kubernetes (k8s)
 
 image::kubernetes.png[]
+
+[#student-notes-2026-12-01]
+=== Student notes (handwritten)
+
+[discrete]
+==== Notes from the teacher
+
+* Homework: look at the Scrum-GitHub tutorial (L11) for the projects.
+* Homework: read through L8 and do the tutorial.
+* For the projects you can use any language, but JavaFX is preferred.
+* In the GitHub repo, create issues under "Issues" (an issue is roughly a task).
+* Each team needs to create one board.
+* Make a user story.
+* For the quiz, the topics will be marked in the curriculum.
+
+[discrete]
+==== Scrum and GitHub
+
+* An *issue* is a generic term for a bug, an extension, a task, ...
+* A *milestone* is roughly a set of closed issues.
+* Even when you use Scrum, you still need to add milestones for the customer.
+
+[discrete]
+==== Working with AI
+
+* When using AI, FIRST write the specification, then start the implementation.
+* There are two types of agents: local agents and agents in the cloud.
+* With AI, always put names in "quotes" to save tokens.
+
+Task – OpenSpec:
+
+. Install it and run `openspec init`, then choose the AIs you want to use.
+. Use `tree` or `ls` to see the structure.
+. The important commands are `/opsx:explore`, `/opsx:propose` and `/opsx:apply`.
+
+[discrete]
+==== Web and Java
+
+* There are two types of internet: one for *humans* (HTML, CSS, ...) and one for *machines* (JSON, ...).
+* A *WebSocket* keeps a connection to the clients and accesses state – unlike a REST API.
+* *Quarkus* is a framework for Java.
+
+[discrete]
+==== Deployment and Kubernetes
+
+Deployment:: Moving the app from the local repo to a server (roughly "publishing" it).
+Render:: Preparing something for visualisation.
+PlantUML:: A library / server for visualising classes, ...
+Infrastructure:: In informatics, e.g. servers, the internet, ...
+Scaling:: When demand increases or decreases, we adapt so we can still manage it.
+
+When something has irregular activity, we need to scale it, and for that Kubernetes is better than plain Docker.
+The LeoCloud uses Kubernetes technology.
+Kubernetes was originally developed at Google (Linus Torvalds created Linux and Git).
+
+[%collapsible]
+.Handwritten original
+====
+image::handwritten/2026-12-01-1.jpg[Handwritten notes 2026-12-01, page 1]
+
+image::handwritten/2026-12-01-2.jpg[Handwritten notes 2026-12-01, page 2]
+====
 
 
 
