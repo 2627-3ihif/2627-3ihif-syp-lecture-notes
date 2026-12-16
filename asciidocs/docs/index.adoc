@@ -180,12 +180,32 @@ homework: read this and work through the tutorial
 
 image::kubernetes.png[]
 
+==2026-12-15
+
+=== Spec-Driven-Development
+
+* Deployment
+* Kubernetes
+
+=== UML Class Diagram and object diagram
+
+image::drei-ebenen-modell-ansi-sparc.png[]
 
 
+* DOM ... Domain Object Model
+
+All objects of the problem area w/o technical objects (like DAO, Sefrvices, ...)
 
 
+* ERD ... Entity Relationship Diagram
 
+DOM in relational form
 
+* CLD ... Class Diagram
+
+DOM in oobject-oriented form
+
+* Master data and transaction data (Stammdaten vs Bewegungsdaten)
 
 
 
