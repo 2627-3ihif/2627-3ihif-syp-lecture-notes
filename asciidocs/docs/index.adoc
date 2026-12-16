@@ -203,7 +203,7 @@ DOM in relational form
 
 * CLD ... Class Diagram
 
-DOM in oobject-oriented form
+DOM in object-oriented form
 
 * Master data and transaction data (Stammdaten vs Bewegungsdaten)
 
