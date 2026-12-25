@@ -208,7 +208,7 @@ DOM in object-oriented form
 
 
 // ---- Plan from here on (written 2026-12-25, from curriculum.yaml and taught.yaml). Comment out or move what changes. ----
-// L = theory (1 UE), P = practice (2 UE). Not scheduled: L15 governance-estimation-hygiene (dropped).
+// L = theory (1 UE), P = practice (2 UE). L15 governance-estimation-hygiene was dropped from the curriculum.
 // No lesson: 2027-02-16 (semester holidays), 2027-03-23 (Easter holidays).
 
 == 2027-01-12
@@ -281,7 +281,7 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-leocl
 
 == 2027-03-02
 
-=== L16 Theory: Planning milestones that can be verified
+=== L15 Theory: Planning milestones that can be verified
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-milestones/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-milestones/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-milestones/questions.html[Questions^]
 
@@ -291,7 +291,7 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-volumes-co
 
 == 2027-03-09
 
-=== L18 Theory: The principle is the subject, not the tool
+=== L17 Theory: The principle is the subject, not the tool
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-principle-not-tool/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-principle-not-tool/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-principle-not-tool/questions.html[Questions^]
 
@@ -303,7 +303,7 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-multi-ser
 
 NOTE: Your application (application and database) runs with Docker Compose.
 
-=== L21 Theory: UML diagram types and when to use them
+=== L20 Theory: UML diagram types and when to use them
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-overview/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-overview/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-overview/questions.html[Questions^]
 
@@ -313,7 +313,7 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-networks-
 
 == 2027-03-30
 
-=== L23 Theory: Use case diagrams and user stories
+=== L22 Theory: Use case diagrams and user stories
 
 // module in preparation
 
@@ -323,7 +323,7 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-ralph
 
 == 2027-04-06
 
-=== L24 Theory: Activity and state diagrams in outline
+=== L23 Theory: Activity and state diagrams in outline
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-activity-state/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-activity-state/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-activity-state/questions.html[Questions^]
 
@@ -333,7 +333,7 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/git-conflicts-rem
 
 == 2027-04-13
 
-=== L25 Theory: Component and deployment diagrams, C4
+=== L24 Theory: Component and deployment diagrams, C4
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-architecture/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-architecture/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-architecture/questions.html[Questions^]
 
@@ -345,7 +345,7 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-architecture/
 
 IMPORTANT: *Milestone M2 – third milestone review.* Bring the UML diagrams of your own feature (source text in the repository).
 
-=== L17 Theory: Acceptance and handover
+=== L16 Theory: Acceptance and handover
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-acceptance/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-acceptance/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-acceptance/questions.html[Questions^]
 
