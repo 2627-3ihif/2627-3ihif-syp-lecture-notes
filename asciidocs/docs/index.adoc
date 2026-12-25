@@ -207,9 +207,8 @@ DOM in object-oriented form
 * Master data and transaction data (Stammdaten vs Bewegungsdaten)
 
 
-// ---- Plan from here on (written 2026-12-25). Comment out or move what changes. ----
-// Not scheduled, probably covered already: L8 Practice ai-basics-prompting, L9 Practice ai-context-continuation,
-// L13 Practice review-milestone-1 (document reviews in December). L15 governance-estimation-hygiene is dropped.
+// ---- Plan from here on (written 2026-12-25, from curriculum.yaml and taught.yaml). Comment out or move what changes. ----
+// L = theory (1 UE), P = practice (2 UE). Not scheduled: L15 governance-estimation-hygiene (dropped).
 // No lesson: 2027-02-16 (semester holidays), 2027-03-23 (Easter holidays).
 
 == 2027-01-12
@@ -218,7 +217,7 @@ DOM in object-oriented form
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/bridge-charter-to-specs/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/bridge-charter-to-specs/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/bridge-charter-to-specs/questions.html[Questions^]
 
-=== L10 Practice: Running a change end to end
+=== P10 Practice: Running a change end to end
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/openspec-hands-on/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/openspec-hands-on/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/openspec-hands-on/questions.html[Questions^]
 
@@ -230,9 +229,9 @@ IMPORTANT: *Checkpoint 1 – Specification* (start of lesson): shared foundation
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-openspec-artifacts/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-openspec-artifacts/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-openspec-artifacts/questions.html[Questions^]
 
-=== L11 Practice: Shaping the agent's working environment
+=== P15 Practice: First milestone review
 
-https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-harness-engineering/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-harness-engineering/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-harness-engineering/questions.html[Questions^]
+https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-1/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-1/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-1/questions.html[Questions^]
 
 == 2027-01-26
 
@@ -242,19 +241,19 @@ IMPORTANT: *Checkpoint 2 – Feature* (start of lesson): first version of your f
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-change-lifecycle/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-change-lifecycle/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-change-lifecycle/questions.html[Questions^]
 
-=== L12 Practice: Repeating workflows and stop conditions
+=== P25 Practice: Checking what the agent produced
 
-https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-agentic-loops/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-agentic-loops/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-agentic-loops/questions.html[Questions^]
+https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-result-verification/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-result-verification/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-result-verification/questions.html[Questions^]
 
 == 2027-02-02
 
-IMPORTANT: *Checkpoint 3 – Defence:* five minutes per person.
+IMPORTANT: *Checkpoint 3 – Defence:* five minutes per person. Milestone M1.
 
 === L13 Theory: Reading project progress from changes
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/bridge-progress-and-milestones/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/bridge-progress-and-milestones/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/bridge-progress-and-milestones/questions.html[Questions^]
 
-=== L18 Practice: Second milestone review
+=== P20 Practice: Second milestone review
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-2/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-2/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-2/questions.html[Questions^]
 
@@ -264,9 +263,9 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/what-is-software-engineering/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/what-is-software-engineering/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/what-is-software-engineering/questions.html[Questions^]
 
-=== L15 Practice: Building an image from a description
+=== P12 Practice: Tutorial: SSH keys and sessions
 
-https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-images/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-images/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-images/questions.html[Questions^]
+https://htl-leonding-college.github.io/curriculum-syp3/modules/ssh-keys-and-sessions/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ssh-keys-and-sessions/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ssh-keys-and-sessions/questions.html[Questions^]
 
 == 2027-02-23
 
@@ -276,9 +275,9 @@ NOTE: Second semester: complete your feature (remaining requirements, including 
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-specs-replace-requirements/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-specs-replace-requirements/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-specs-replace-requirements/questions.html[Questions^]
 
-=== L16 Practice: Data and configuration outside the container
+=== P13 Practice: Tutorial: an agent in a LeoCloud pod
 
-https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-volumes-config/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-volumes-config/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-volumes-config/questions.html[Questions^]
+https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-leocloud/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-leocloud/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-leocloud/questions.html[Questions^]
 
 == 2027-03-02
 
@@ -286,19 +285,19 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-volumes-co
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-milestones/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-milestones/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-milestones/questions.html[Questions^]
 
-=== L19 Practice: Describing an application of several services
+=== P18 Practice: Data and configuration outside the container
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-volumes-config/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-volumes-config/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-volumes-config/questions.html[Questions^]
 
 == 2027-03-09
 
 === L18 Theory: The principle is the subject, not the tool
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-principle-not-tool/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-principle-not-tool/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-principle-not-tool/questions.html[Questions^]
 
-=== L20 Practice: Application with a database
+=== P22 Practice: Application with a database
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-multi-service/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-multi-service/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-multi-service/questions.html[Questions^]
 
 == 2027-03-16
 
@@ -306,39 +305,39 @@ NOTE: Your application (application and database) runs with Docker Compose.
 
 === L21 Theory: UML diagram types and when to use them
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-overview/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-overview/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-overview/questions.html[Questions^]
 
-=== L21 Practice: Networks, dependencies and start order
+=== P23 Practice: Networks, dependencies and start order
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-networks-dependencies/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-networks-dependencies/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-networks-dependencies/questions.html[Questions^]
 
 == 2027-03-30
 
-=== L22 Theory: Use case diagrams
+=== L23 Theory: Use case diagrams and user stories
 
 // module in preparation
 
-=== L17 Practice: Images for more than one processor architecture
+=== P14 Practice: Tutorial: a Ralph loop with any agent
 
-https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-multiarch/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-multiarch/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-multiarch/questions.html[Questions^]
+https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-ralph-loop/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-ralph-loop/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-ralph-loop/questions.html[Questions^]
 
 == 2027-04-06
 
-=== L23 Theory: Class and object diagrams (continued)
+=== L24 Theory: Activity and state diagrams in outline
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-activity-state/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-activity-state/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-activity-state/questions.html[Questions^]
 
-=== L23 Practice: Checking what the agent produced
+=== P5 Practice: Conflicts and remote repositories
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/git-conflicts-remotes/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/git-conflicts-remotes/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/git-conflicts-remotes/questions.html[Questions^]
 
 == 2027-04-13
 
-=== L24 Theory: Activity diagrams
+=== L25 Theory: Component and deployment diagrams, C4
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-architecture/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-architecture/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-architecture/questions.html[Questions^]
 
-=== L22 Practice: Presentations from the same source
+=== P24 Practice: Presentations from the same source
 
 // module in preparation
 
@@ -346,47 +345,43 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-multiarch/
 
 IMPORTANT: *Milestone M2 – third milestone review.* Bring the UML diagrams of your own feature (source text in the repository).
 
-=== L25 Theory: State diagrams in outline
-
-// module in preparation
-
-=== L24 Practice: Third milestone review
-
-// module in preparation
-
-== 2027-04-27
-
 === L17 Theory: Acceptance and handover
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-acceptance/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-acceptance/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-acceptance/questions.html[Questions^]
 
-=== L25 Practice: Agents in the running project
+=== P26 Practice: Third milestone review
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-3/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-3/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-3/questions.html[Questions^]
 
-== 2027-05-04
-
-NOTE: Web applications are deployed on Minikube. Client applications (JavaFX) are not; Minikube is still covered in the lessons.
+== 2027-04-27
 
 === L26 Theory: Written exams and oral assessment
 
 // module in preparation
 
-=== L26 Practice: Container orchestration, first look
+=== P19 Practice: Images for more than one processor architecture
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-multiarch/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-multiarch/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-multiarch/questions.html[Questions^]
+
+== 2027-05-04
+
+NOTE: Web applications are deployed on Minikube. Client applications (JavaFX) are not; Minikube is still covered in the lessons.
+
+=== P29 Practice: Running an application on the orchestrator
+
+https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-deploy/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-deploy/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-deploy/questions.html[Questions^]
 
 == 2027-05-11
 
-=== L27 Practice: Running an application on the orchestrator
+=== P30 Practice: Reaching an application from outside
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-services/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-services/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-services/questions.html[Questions^]
 
 == 2027-05-18
 
-=== L28 Practice: Reaching an application from outside
+=== P27 Practice: Tutorial: graph engineering with git worktrees
 
-// module in preparation
+https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-graph/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-graph/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-graph/questions.html[Questions^]
 
 == 2027-05-25
 
