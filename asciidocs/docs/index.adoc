@@ -179,7 +179,7 @@ homework: read this and work through the tutorial
 
 image::kubernetes.png[]
 
-==2026-12-15
+== 2026-12-15
 
 === Spec-Driven-Development
 
@@ -212,6 +212,10 @@ DOM in object-oriented form
 // No lesson: 2027-02-16 (semester holidays), 2027-03-23 (Easter holidays).
 
 == 2027-01-12
+
+IMPORTANT: *Project documents – individual check.* If none of the commits in your team's project documents is yours, you explain one section of your team's charter or specification to the teacher in this lesson (about three minutes). If you can explain it, you keep the team grade for the documents; otherwise your share of the team grade is reduced.
+
+NOTE: *Git identity.* Some commits are not linked to a GitHub account, so they count for nobody. Set `git config --global user.email` to an email address of your GitHub account (https://github.com/settings/emails[GitHub email settings^]) and push only with the account that is a member of the organisation `2627-3ihif`.
 
 === L9 Theory: From project charter to specifications
 
