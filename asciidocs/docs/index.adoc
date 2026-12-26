@@ -237,6 +237,18 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-openspec-arti
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-1/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-1/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-1/questions.html[Questions^]
 
+[NOTE]
+====
+*Adapted to checkpoint 1.* Nothing is finished or archived yet, so this review works on your OpenSpec change. Each team reviews another team, about 15 minutes per team:
+
+. *Three sentences:* what runs (the shared foundation), what is next, what is blocked.
+. *Direction:* does your change match your charter and the feature assignment sheet?
+. *One scenario:* the reviewing team picks a scenario from your OpenSpec change and checks that it can be tested (given, when, then; an error case for every rule).
+. *On screen:* the milestones `Checkpoint 1–3`, one issue per feature with one person assigned, and the pull request of your change.
+. *Open questions:* your list of assumptions and open questions. "None" is not accepted.
+. *Findings* (location, defect, repair) go into your OpenSpec pull request as review comments before the lesson ends. Within one week each finding becomes a task in your change or is rejected with a reason.
+====
+
 == 2027-01-26
 
 IMPORTANT: *Checkpoint 2 – Feature* (start of lesson): first version of your feature (core rule and priority 1 requirements), end to end, with tests; reviewed pull request.
