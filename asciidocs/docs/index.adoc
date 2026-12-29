@@ -562,6 +562,8 @@ https://htl-leonding-college.github.io/curriculum-syp3/modules/sdd-change-lifecy
 
 https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-result-verification/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-result-verification/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-result-verification/questions.html[Questions^]
 
+NOTE: *Review of your feature pull request.* How carefully people have to read a change depends on its risk, not on who wrote it: see https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-result-verification/index.html#_who_reviews_when_agents_write_the_code[Who reviews when agents write the code?^]. Code for login, roles or payment counts as high risk. Whatever the risk, the teammate who reviews tests one edge case personally.
+
 == 2027-02-02
 
 IMPORTANT: *Checkpoint 3 – Defence:* five minutes per person. Milestone M1.
