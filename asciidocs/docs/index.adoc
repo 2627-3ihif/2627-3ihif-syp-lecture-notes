@@ -15,6 +15,15 @@ icon:github-square[link=https://github.com/2627-3ihif/2627-3ihif-syp-lecture-not
 icon:home[link=http://edufs.edu.htl-leonding.ac.at/~t.stuetz/hugo/2021/01/lecture-notes/]
 endif::backend-html5[]
 
+[TIP]
+.Preparing for the quiz
+====
+The quiz only asks about topics already covered in class. They are marked with ✓ in the https://htl-leonding-college.github.io/curriculum-syp3/#_lessons[curriculum^]. The questions are based on two public catalogues, both with answers. Learn from both:
+
+* https://htl-leonding-college.github.io/curriculum-syp3/questions/index.html[Question catalogue of the curriculum^] (English)
+* https://htl-leonding-college.github.io/fragenkatalog/#jahrgang-3[Fragenkatalog^] (German), third year and https://htl-leonding-college.github.io/fragenkatalog/#voraussetzungen[prerequisites^]
+====
+
 == General
 
 https://htl-leonding-college.github.io/curriculum-syp3/[Curriculum^]
