@@ -19,7 +19,6 @@ endif::backend-html5[]
 
 https://htl-leonding-college.github.io/curriculum-syp3/[Curriculum^]
 
-
 == 2026-09-22
 
 * Introduction
@@ -472,54 +471,105 @@ image::handwritten/2026-12-01-2.jpg[Handwritten notes 2026-12-01, page 2]
 ====
 
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-networks-dependencies/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-networks-dependencies/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/compose-networks-dependencies/questions.html[Questions^]
 
+== 2027-03-30
 
+=== L22 Theory: Use case diagrams and user stories
 
+// module in preparation
 
+=== P14 Practice: Tutorial: a Ralph loop with any agent
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-ralph-loop/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-ralph-loop/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-ralph-loop/questions.html[Questions^]
 
+== 2027-04-06
 
+=== L23 Theory: Activity and state diagrams in outline
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-activity-state/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-activity-state/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-activity-state/questions.html[Questions^]
 
+=== P5 Practice: Conflicts and remote repositories
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/git-conflicts-remotes/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/git-conflicts-remotes/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/git-conflicts-remotes/questions.html[Questions^]
 
+== 2027-04-13
 
+=== L24 Theory: Component and deployment diagrams, C4
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-architecture/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-architecture/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/uml-architecture/questions.html[Questions^]
 
+=== P24 Practice: Presentations from the same source
 
+// module in preparation
 
+== 2027-04-20
 
+IMPORTANT: *Milestone M2 – third milestone review.* Bring the UML diagrams of your own feature (source text in the repository).
 
+=== L16 Theory: Acceptance and handover
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-acceptance/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-acceptance/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/governance-acceptance/questions.html[Questions^]
 
+=== P26 Practice: Third milestone review
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-3/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-3/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/review-milestone-3/questions.html[Questions^]
 
+== 2027-04-27
 
+=== L26 Theory: Written exams and oral assessment
 
+// module in preparation
 
+=== P19 Practice: Images for more than one processor architecture
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-multiarch/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-multiarch/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/docker-multiarch/questions.html[Questions^]
 
+== 2027-05-04
 
+NOTE: Web applications are deployed on Minikube. Client applications (JavaFX) are not; Minikube is still covered in the lessons.
 
+=== P29 Practice: Running an application on the orchestrator
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-deploy/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-deploy/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-deploy/questions.html[Questions^]
 
+== 2027-05-11
 
+=== P30 Practice: Reaching an application from outside
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-services/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-services/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/minikube-services/questions.html[Questions^]
 
+== 2027-05-18
 
+=== P27 Practice: Tutorial: graph engineering with git worktrees
 
+https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-graph/index.html[Lesson^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-graph/exercises.html[Exercises^] · https://htl-leonding-college.github.io/curriculum-syp3/modules/ai-tutorial-graph/questions.html[Questions^]
 
+== 2027-05-25
 
+Project work: acceptance tests with the client.
 
+== 2027-06-01
 
+Project work: acceptance tests with the client.
 
+== 2027-06-08
 
+Reserve.
 
+== 2027-06-15
 
+Reserve.
 
+== 2027-06-22
 
+IMPORTANT: *Milestone M3 – acceptance and handover.*
 
+== 2027-06-29
 
+Reserve.
 
+== 2027-07-06
 
+Reserve.
 
