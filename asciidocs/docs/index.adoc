@@ -42,6 +42,8 @@ Provider ... github, gitlab, bitbucket, ...
 [#student-notes-2026-09-22]
 === Student notes (handwritten)
 
+NOTE: Notes taken by a student. The text was corrected on 2026-12-29; the photos show the uncorrected original.
+
 [discrete]
 ==== Notes from the teacher
 
@@ -50,7 +52,7 @@ Provider ... github, gitlab, bitbucket, ...
 * Grading:
 ** 50 % project
 ** 50 % tests
-** The questions (quizzes) only count if you are between two grades.
+** The quiz questions count as stated on the grading sheet (Notenblatt).
 * Homework: you only get a plus if you can explain what you did, but you get a minus if you don't do it.
 * Do the tutorial for starting a Git repository at home.
 * In Git graphs, "index" means the staging area.
@@ -80,7 +82,7 @@ Legacy system:: An old system.
 A project is unique, time-bound and goal-directed.
 
 * *Governance* means the goals, milestones, deliverables and responsibilities – things that are set outside of the project itself.
-* A *specification* is the technical description.
+* A *specification* describes precisely what a system does, seen from outside: what, not how.
 * The steps are: Problem → Design → Implementation → Test.
 * The initial situation never already includes a solution.
 * *Quality* is good if the result is exactly what people want.
@@ -145,6 +147,8 @@ image::handwritten/2026-09-22-2.jpg[Handwritten notes 2026-09-22/29, page 2]
 [#student-notes-2026-09-29]
 === Student notes (handwritten)
 
+NOTE: Notes taken by a student. The text was corrected on 2026-12-29; the photos show the uncorrected original.
+
 [discrete]
 ==== Notes from the teacher
 
@@ -177,7 +181,7 @@ The problem is that several people want to work on the same project at the same 
 * A *fork* is your own copy of a repo on your account. For example, we can fork the last free version of a project and use that.
 * *Git* is the technology. A *Git provider* hosts this technology and provides it to customers.
 * *Hotfix vs. bugfix*: a hotfix must happen very fast.
-* NEVER commit and push a version that doesn't work.
+* NEVER push a version that doesn't work to `main`. On your own feature branch, unfinished work is fine.
 
 [discrete]
 ==== Writing good code
@@ -221,11 +225,13 @@ image::https://htl-leonding-college.github.io/git-lecture-notes/images/fork-and-
 [#student-notes-2026-10-06]
 === Student notes (handwritten)
 
+NOTE: Notes taken by a student. The text was corrected on 2026-12-29; the photos show the uncorrected original.
+
 [discrete]
 ==== Text formats
 
-Markdown:: A markup language and a formatting tool.
-AsciiDoctor:: Similar to Markdown, but Markdown is probably better for AI.
+Markdown:: A simple markup language for formatting text.
+AsciiDoc:: A markup language similar to Markdown, but with more features. Asciidoctor is the tool that converts it, e.g. to HTML.
 CSV:: Comma-Separated Values. (In German settings, semicolons are often used instead of commas.)
 
 [discrete]
@@ -233,7 +239,7 @@ CSV:: Comma-Separated Values. (In German settings, semicolons are often used ins
 
 * A *shareholder* is roughly the owner. A *stakeholder* is anyone who is affected by the project, or thinks they are affected.
 * A goals agreement answers four questions: *What for? For whom? What is the result? What are the criteria for the result?*
-* We can also define *non-goals*. They are not a promise, just a statement.
+* We can also define *non-goals*. They say what the project explicitly does not do. That limits the scope, so they are mandatory in our project charter.
 * Companies can measure how employees feel at the company, for example with the fluctuation rate (how many people quit) or sick days.
 * *Legacy* means the inherited, old stuff.
 
@@ -241,23 +247,23 @@ CSV:: Comma-Separated Values. (In German settings, semicolons are often used ins
 ==== Linux
 
 * *Alpine* is a very small Linux distribution.
-* A *distribution* is roughly like a version: the kernel is always the same, but the applications change.
+* A *distribution* is the Linux kernel together with a package manager and a selection of programs. All distributions use the Linux kernel, but not the same version of it.
 * *CLI* = Command Line Interface, also called terminal or command line.
-* A *package manager* looks for and installs updates of your software automatically, e.g. `brew` or `apt`.
+* A *package manager* installs, updates and removes software on command, including everything the software depends on, e.g. `brew` or `apt`.
 
 [discrete]
 ==== Docker
 
 Docker separates applications from each other, like a VM, but it is way faster.
-The difference is that the operating systems are still connected and have to use the same kernel.
-You can only use the software inside Docker over ports.
+The difference is that a VM has its own operating system with its own kernel, while all containers share the kernel of the host.
+To reach a service in a container over the network, you have to publish its port. You can also run commands inside a container with `docker exec`.
 Podman is an alternative that works like Docker.
 
 The components of Docker:
 
-Image:: Immutable files, e.g. the files of an operating system.
-Container:: Files and a running process. A container gets a copy of the immutable files of an image. An operating system runs inside it, but there is no window manager – you have to work with the CLI.
-Volume:: A file on your PC that Docker uses. If we delete the volume, we delete the file.
+Image:: An unchangeable package of an application and everything it needs to run. It is the template for containers.
+Container:: A running instance of an image: an isolated process on the host. It uses the files of the image and has its own writable layer on top. No operating system of its own is started, and there is usually no graphical interface – you work with the CLI.
+Volume:: Storage managed by Docker outside the container. The data is still there when the container is deleted. If we delete the volume, the data is gone.
 Docker registry:: The place where the images live.
 
 [%collapsible]
@@ -300,6 +306,8 @@ image::handwritten/2026-10-06-1.jpg[Handwritten notes 2026-10-06]
 [#student-notes-2026-11-03]
 === Student notes (handwritten)
 
+NOTE: Notes taken by a student. The text was corrected on 2026-12-29; the photos show the uncorrected original.
+
 [discrete]
 ==== Notes from the teacher
 
@@ -314,7 +322,7 @@ A Java program is translated by the Java compiler into *bytecode*, which runs on
 A C# program is translated by the C# compiler into *MSIL*, which runs on the *CLR*.
 Both the JVM and the CLR run on the operating system, which runs on the hardware.
 
-* A *compiler* takes the text and turns it into a binary, e.g. Java, C#.
+* A *compiler* translates the whole source code before it runs: into machine code (e.g. C) or into an intermediate code such as bytecode (Java) or MSIL (C#).
 * An *interpreter* processes every line into a machine-readable line, e.g. JavaScript.
 * A *native binary* is specific (native) to one processor.
 
@@ -322,7 +330,7 @@ Both the JVM and the CLR run on the operating system, which runs on the hardware
 ==== AI
 
 LLM:: Large Language Model.
-AI agent:: A piece of software that communicates with the model (LLM).
+AI agent:: A program that uses a language model (LLM) to work towards a goal in several steps. It chooses tools, runs them and lets the results decide the next step.
 Prompt:: The request text for the agent.
 Harness:: Connects software tools (e.g. with MCP) and the LLM, and delivers the context, the prompt etc. to the LLM.
 JSON:: JavaScript Object Notation.
@@ -331,17 +339,17 @@ JSON:: JavaScript Object Notation.
 ==== Logins and users
 
 * *Credentials* = username and password.
-* If we need an AI to log in somewhere for us, we create an SSH key.
+* If we need an AI to log in somewhere for us, we create a separate SSH key for it with as few rights as possible. We never give it our own password.
 * *Keycloak* is software to manage all your users and their passwords.
 
 [discrete]
 ==== Other terms
 
 `.gitkeep`:: Git doesn't save empty folders, so we put an empty `.gitkeep` file into them so Git still saves them.
-Status:: Non-consuming, a state.
+Status:: The current state of something.
 Dashboard:: A place where we see important information.
 Stack:: Literally a "Stapel" (pile), e.g. of operating system and software layers.
-PostgreSQL:: A small, good database software.
+PostgreSQL:: A powerful, free (open source) relational database system.
 
 [%collapsible]
 .Handwritten original
@@ -411,6 +419,8 @@ image::kubernetes.png[]
 [#student-notes-2026-12-01]
 === Student notes (handwritten)
 
+NOTE: Notes taken by a student. The text was corrected on 2026-12-29; the photos show the uncorrected original.
+
 [discrete]
 ==== Notes from the teacher
 
@@ -426,7 +436,7 @@ image::kubernetes.png[]
 ==== Scrum and GitHub
 
 * An *issue* is a generic term for a bug, an extension, a task, ...
-* A *milestone* is roughly a set of closed issues.
+* A *milestone* is a result that can be checked, with a date. In GitHub, a milestone groups the issues that belong to it; it is reached when they are done and the result has been checked.
 * Even when you use Scrum, you still need to add milestones for the customer.
 
 [discrete]
@@ -434,7 +444,7 @@ image::kubernetes.png[]
 
 * When using AI, FIRST write the specification, then start the implementation.
 * There are two types of agents: local agents and agents in the cloud.
-* With AI, always put names in "quotes" to save tokens.
+* With AI, put names in "quotes", so that it is clear what is a name. (This does not save tokens.)
 
 Task – OpenSpec:
 
@@ -445,16 +455,16 @@ Task – OpenSpec:
 [discrete]
 ==== Web and Java
 
-* There are two types of internet: one for *humans* (HTML, CSS, ...) and one for *machines* (JSON, ...).
-* A *WebSocket* keeps a connection to the clients and accesses state – unlike a REST API.
+* There is one internet, but two kinds of content: web pages for *humans* (HTML, CSS, ...) and APIs for *machines* (JSON, ...).
+* A *WebSocket* keeps the connection between client and server open, so both can send at any time. A REST API answers one request at a time and is stateless.
 * *Quarkus* is a framework for Java.
 
 [discrete]
 ==== Deployment and Kubernetes
 
-Deployment:: Moving the app from the local repo to a server (roughly "publishing" it).
+Deployment:: Bringing a certain version of the app to a server and starting it there, so that it can be used.
 Render:: Preparing something for visualisation.
-PlantUML:: A library / server for visualising classes, ...
+PlantUML:: A tool that draws diagrams from text, e.g. class diagrams.
 Infrastructure:: In informatics, e.g. servers, the internet, ...
 Scaling:: When demand increases or decreases, we adapt so we can still manage it.
 
